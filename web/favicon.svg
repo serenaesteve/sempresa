@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .t { fill: none; stroke: #17191f; } .r { fill: #17191f; } .a { fill: #2f55c8; }
+    @media (prefers-color-scheme: dark) { .t { stroke: #ececec; } .r { fill: #ececec; } .a { fill: #6f8fe8; } }
+  </style>
+  <!-- un bocadillo de chat que es también una tienda: toldo arriba, puerta y la cola del bocadillo -->
+  <path class="t" d="M12 28v15a7 7 0 0 0 7 7h2v9l10-9h14a7 7 0 0 0 7-7V28" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path class="a" d="M13 7h38a3 3 0 0 1 2.9 2.200L58 23a6.5 6.5 0 0 1-13 1.5 6.5 6.5 0 0 1-13 0 6.5 6.5 0 0 1-13 0A6.5 6.5 0 0 1 6 23L10.1 9.200A3 3 0 0 1 13 7z"/>
+  <circle class="r" cx="24" cy="40" r="2.8"/><circle class="r" cx="32" cy="40" r="2.8"/><circle class="r" cx="40" cy="40" r="2.8"/>
+</svg>
